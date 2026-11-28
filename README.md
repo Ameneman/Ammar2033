@@ -8,11 +8,11 @@
 
 <br>
 
-<a href="https://github.com/Ammar2033">
+<a href="https://github.com/Ammqr2011">
   <img src="https://komarev.com/ghpvc/?username=Ammar2033&label=Profile%20Views&color=58A6FF&style=for-the-badge" alt="Profile views"/>
 </a>
 
-<a href="https://github.com/Ammar2033?tab=followers">
+<a href="https://github.com/Ammqr2011?tab=followers">
   <img src="https://img.shields.io/github/followers/Ammar2033?label=Followers&style=for-the-badge&color=238636" alt="Followers"/>
 </a>
 
